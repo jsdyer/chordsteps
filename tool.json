@@ -1,16 +1,26 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "chordsteps",
+  "title": "Chord Steps",
+  "description": "Choose two guitar chords, see which fingers stay put and hear the change at your own pace.",
+  "category": "media",
+  "tags": [
+    "guitar",
+    "chords",
+    "fretboard",
+    "music",
+    "fingering",
+    "practice",
+    "voicings",
+    "left handed",
+    "strumming"
+  ],
+  "icon": "disc-3",
+  "url": "/chordsteps/",
+  "source": "https://github.com/jsdyer/chordsteps",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "reference",
+    "detail": "Open Guitar Chords supplies the shapes. Your browser compares finger positions and plays the notes."
   }
 }
